@@ -15,3 +15,7 @@ pip install -r requirements.txt
 python calculator.py
 pytest -v
 ```
+
+## CI Verification
+Automatic CI trigger verified on push to `main`.
+
